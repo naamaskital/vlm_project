@@ -1,0 +1,12 @@
+.venv/
+venv/
+vl_guard_raw/
+models/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.vscode/
+*.tar.gz
+*.zip
